@@ -1,4 +1,4 @@
-# Avvio remoto di Tweak Andrew, protetto da password. Si lancia con:
+# Avvio remoto di Software PcFixPro Italia, protetto da password. Si lancia con:
 #   irm tweak.pcfixproitalia.it | iex
 # Online c'e' solo il programma cifrato (tweak.bin, AES-256 con chiave dalla
 # password): senza password non serve a nulla. Decifrato resta in memoria e
@@ -19,7 +19,7 @@ $TA_codice = & {
         return $null
     }
 
-    Write-Host 'Scarico Tweak Andrew...' -ForegroundColor Cyan
+    Write-Host 'Scarico Software PcFixPro Italia...' -ForegroundColor Cyan
     try { $dati = (New-Object Net.WebClient).DownloadData("$sito/tweak.bin?$([DateTime]::UtcNow.Ticks)") }
     catch { Write-Host "ERRORE: download non riuscito ($($_.Exception.Message))." -ForegroundColor Red; return $null }
 
